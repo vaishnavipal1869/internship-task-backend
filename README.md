@@ -81,10 +81,6 @@ This project implements a full-stack application with a secure REST API backend 
 - **Database**: Use MongoDB Atlas for cloud database with auto-scaling.
 - **Deployment**: Containerize with Docker and deploy to Kubernetes or serverless platforms.
 
-## Deployment
 
-The application can be deployed to Vercel, Netlify, or any Node.js hosting platform. For production, use environment variables for secrets and configure MongoDB Atlas.
 
-## License
 
-This project is for internship evaluation purposes.
